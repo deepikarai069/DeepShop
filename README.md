@@ -1,46 +1,50 @@
 # 🛍️ DeepShop — Full Stack E-Commerce Platform
 
-> Built with ☕ Java + Spring Boot on the backend, and ⚛️ React (Vite) on the frontend.
+> A modern Full Stack E-Commerce application built with ☕ Java, Spring Boot, MySQL, and ⚛️ React (Vite).
 
-Hi, I'm **Deepika Rai** — this is DeepShop, a full-stack online shopping application I built to strengthen my hands-on skills in Java backend development and modern React frontend workflows. It covers the core flow of an e-commerce platform: browsing products, managing a cart, and handling orders through a clean REST API.
+Hi! 👩‍💻 I'm **Deepika Rai**, an aspiring **Java Full Stack Developer** passionate about building scalable, user-friendly web applications.
 
----
-
-## 💡 Why I Built This
-
-I wanted a project that goes beyond simple CRUD tutorials and actually mirrors how real online stores work under the hood — a decoupled frontend and backend talking over REST, a proper database layer, and a UI that's actually usable. DeepShop is that project.
+**DeepShop** is a full-stack e-commerce platform developed to gain hands-on experience with enterprise backend development using Spring Boot and modern frontend development with React. The application demonstrates a clean separation between frontend and backend through RESTful APIs while covering the core workflow of an online shopping platform.
 
 ---
 
-## 🧱 Tech Stack
+# 💜 Project Overview
 
-| Layer      | Technologies                                  |
-|------------|------------------------------------------------|
-| Backend    | Java 17+, Spring Boot, Spring Data JPA, Maven  |
-| Database   | MySQL                                          |
-| Frontend   | React.js, Vite, Axios, Bootstrap               |
+DeepShop is designed to simulate a real-world e-commerce application where users can browse products, manage inventory, and interact with a responsive frontend powered by a Spring Boot backend.
+
+The project follows a layered architecture and demonstrates best practices in REST API development, database management, and frontend-backend integration.
 
 ---
 
-## 📁 Project Structure
+# 🛠️ Tech Stack
 
-```
+| Layer | Technologies |
+|--------|--------------|
+| Backend | Java 17+, Spring Boot, Spring Data JPA, Maven |
+| Database | MySQL |
+| Frontend | React.js, Vite, Axios, Bootstrap |
+
+---
+
+# 📂 Project Structure
+
+```text
 DeepShop/
-├── Ecommerce-Backend/       # Spring Boot REST API
-│   ├── controller/          # REST endpoints
-│   ├── model/                # JPA entity classes
-│   ├── repo/                  # Spring Data JPA repositories
-│   ├── service/               # Business logic layer
+├── Ecommerce-Backend/
+│   ├── controller/
+│   ├── model/
+│   ├── repo/
+│   ├── service/
 │   ├── resources/
 │   │   ├── application.properties
-│   │   └── data1.sql          # Seed data
+│   │   └── data1.sql
 │   └── pom.xml
 │
-└── Ecommerce-Frontend/       # React + Vite client
+└── Ecommerce-Frontend/
     ├── public/
     ├── src/
-    │   ├── components/         # Reusable UI components
-    │   ├── pages/               # Page-level views
+    │   ├── components/
+    │   ├── pages/
     │   ├── App.jsx
     │   └── main.jsx
     ├── package.json
@@ -49,84 +53,108 @@ DeepShop/
 
 ---
 
-## ⚙️ Getting Started
+# 🚀 Getting Started
 
-### 1️⃣ Backend Setup
+## 1️⃣ Backend Setup
 
-**Step 1 — Create the database**
+### Create Database
+
 ```sql
 CREATE DATABASE deepshop_db;
 ```
 
-**Step 2 — Configure `application.properties`**
+### Configure `application.properties`
+
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/deepshop_db
 spring.datasource.username=root
 spring.datasource.password=yourpassword
+
 spring.jpa.hibernate.ddl-auto=update
 ```
 
-**Step 3 — Run the backend**
+### Run Backend
+
 ```bash
 cd Ecommerce-Backend
 mvn spring-boot:run
 ```
 
-On first startup, `data1.sql` seeds the database with sample product data automatically.
+The backend will start at:
 
-The backend runs on: `http://localhost:8080`
+```
+http://localhost:8080
+```
+
+Sample product data is automatically loaded using **data1.sql**.
 
 ---
 
-### 2️⃣ Frontend Setup
+## 2️⃣ Frontend Setup
 
 ```bash
 cd Ecommerce-Frontend
+
 npm install
+
 npm run dev
 ```
 
-The app will be live at: `http://localhost:5173`
+Frontend runs at:
 
-> If you change the backend port, make sure to update the API base URL used in the Axios calls inside `src/`.
+```
+http://localhost:5173
+```
 
----
-
-## 📡 API Reference
-
-| Method | Endpoint          | Description           |
-|--------|-------------------|------------------------|
-| GET    | `/products`       | Fetch all products     |
-| GET    | `/products/{id}`  | Fetch a single product |
-| POST   | `/products`       | Add a new product      |
-| PUT    | `/products/{id}`  | Update a product       |
-| DELETE | `/products/{id}`  | Delete a product       |
+> Update the Axios base URL if the backend is running on a different port.
 
 ---
 
-## ✨ Current Features
+# 📡 REST API
 
-- 🧾 Product listing pulled live from the Spring Boot backend
-- ⚡ Fast, component-driven UI with React + Vite
-- 📱 Responsive design that works across screen sizes
-- 🔌 Clean separation between frontend and backend via REST
-
-## 🚧 Planned Improvements
-
-- [ ] Shopping cart with persistent state
-- [ ] User authentication (Spring Security + JWT)
-- [ ] Checkout flow with order summary
-- [ ] Admin dashboard for managing inventory
-- [ ] Search and category filtering
+| Method | Endpoint | Description |
+|----------|----------------|----------------|
+| GET | `/products` | Fetch all products |
+| GET | `/products/{id}` | Fetch product by ID |
+| POST | `/products` | Add new product |
+| PUT | `/products/{id}` | Update product |
+| DELETE | `/products/{id}` | Delete product |
 
 ---
 
-## 🙋 About Me
+# ✨ Key Features
 
-**Deepika Rai**
-Java Full Stack Developer (in progress 🚀)
-Feel free to connect or reach out if you'd like to discuss this project or collaborate!
+- 🛒 Browse products through REST APIs
+- 📦 Product management (CRUD operations)
+- ⚡ Fast React + Vite frontend
+- 📱 Responsive user interface
+- 🔗 RESTful communication between frontend and backend
+- 🗄️ MySQL database integration using Spring Data JPA
+- 🧩 Layered architecture for better maintainability
 
 ---
 
-⭐ If you found this project useful or interesting, consider giving it a star!
+# 🚀 Upcoming Features
+
+- 🔐 Spring Security + JWT Authentication
+- 🛍️ Shopping Cart
+- ❤️ Wishlist
+- 💳 Checkout & Order Management
+- 👩‍💼 Admin Dashboard
+- 🔍 Product Search & Category Filters
+- 📊 Order History
+- ⭐ Product Reviews & Ratings
+
+---
+
+# 👩‍💻 About Me
+
+### Deepika Rai
+
+💜 Aspiring Java Full Stack Developer
+
+I'm passionate about backend development, problem-solving, and building scalable applications using Java and Spring Boot. Currently exploring Full Stack Development while continuously improving my software engineering skills through real-world projects.
+
+---
+
+⭐ If you found this project helpful or interesting, feel free to give it a **Star**!
